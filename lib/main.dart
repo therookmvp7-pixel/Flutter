@@ -1,8 +1,4 @@
-
 import 'package:flutter/material.dart';
-import 'package:flutter_app/telegramApp.dart';
+import 'calculator.dart';
 
-
-void main() => runApp(TelegramApp());
-
-
+void main() => runApp(CalculatorApp());
