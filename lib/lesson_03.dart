@@ -1,4 +1,4 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_app/calculator.dart';
 import 'package:flutter_app/tempuretureApp.dart';
-void main() => runApp(Calculator());
+void main() => runApp(TemperatureApp());
